@@ -5,3 +5,5 @@ ImportError: libnccl.so.2: cannot open shared object file: No such file or direc
 sudo apt install libnccl2
 
 TypeError: LoraConfig.__init__() got an unexpected keyword argument 'use_dora'
+pip uninstall peft
+pip install peft
