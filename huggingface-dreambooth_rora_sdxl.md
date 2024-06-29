@@ -7,5 +7,6 @@
 * TypeError: LoraConfig.__init__() got an unexpected keyword argument 'use_dora'<br>
 `pip uninstall peft`<br>
 `pip install peft`<br>
-* ClobberError: This transaction has incompatible packages due to a shared path.
+
+* ClobberError: This transaction has incompatible packages due to a shared path.<br>
 Try doing `conda clean --all` before running this command.<be>
