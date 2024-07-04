@@ -20,11 +20,11 @@ sudo apt install python3.10 python3.10-venv python3.10-dev
 
 git clone https://github.com/huggingface/diffusers
 cd diffusers
-#注意加权限sudo
+#注意加权限sudo（这一步会出错，多半两次，再出错了，也没关系，往下走步骤 ）
 sudo pip install -e .
 
-
-
+pip install -r requirements_sdxl.txt
+accelerate config default
 
 * ImportError: libcudnn.so.8: cannot open shared object file: No such file or directory<br>
 `conda install -c nvidia cudnn`
