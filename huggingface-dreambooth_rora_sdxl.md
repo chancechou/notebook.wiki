@@ -20,8 +20,14 @@ sudo apt install python3.10 python3.10-venv python3.10-dev
 
 git clone https://github.com/huggingface/diffusers
 cd diffusers
-#注意加权限sudo（这一步会出错，多半两次，再出错了，也没关系，往下走步骤 ）
+#注意加权限sudo
 sudo pip install -e .
+
+      pip._vendor.urllib3.exceptions.ReadTimeoutError: HTTPSConnectionPool(host='files.pythonhosted.org', port=443): Read timed out.
+      [end of output]
+可以加指定源
+sudo pip install -e . -i https://pypi.doubanio.com/simple
+
 
 pip install -r requirements_sdxl.txt
 accelerate config default
