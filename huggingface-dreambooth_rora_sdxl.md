@@ -33,7 +33,19 @@ pip install -r requirements_sdxl.txt
 accelerate config default
 
 * ImportError: libcudnn.so.8: cannot open shared object file: No such file or directory<br>
+先查touch cuda版本，再找cuda对应的 cudnn版本
 `conda install -c nvidia cudnn`
+
+          官网下载地址  https://developer.nvidia.com/rdp/cudnn-archive
+	2、打开网址：https://docs.nvidia.com/deeplearning/cudnn/install-guide/index.html 用作参考
+	3、重命名：mv dash.deb  cudnn-local-repo-ubuntu2204-8.9.7.29_1.0-1_amd64.deb 
+	4：依次敲以下命令：
+		sudo dpkg -i cudnn-local-repo-ubuntu2204-8.9.7.29_1.0-1_amd64.deb
+		sudo cp /var/cudnn-local-repo-*/cudnn-local-*-keyring.gpg /usr/share/keyrings/
+		sudo apt-get update
+		sudo apt-cache madison libcudnn8
+		sudo apt-get install libcudnn8=8.9.7.29-1+cuda12.2
+
 
 * ImportError: libnccl.so.2: cannot open shared object file: No such file or directory<br>
 `sudo apt install libnccl2`
